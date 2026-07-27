@@ -44,3 +44,10 @@ htmlcov/
 # OS
 .DS_Store
 Thumbs.db
+
+# Generated output
+manifest.json
+bundle.md
+
+# Agent credentials
+.opencode/
