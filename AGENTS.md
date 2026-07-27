@@ -10,6 +10,26 @@
 
 This document defines specialized engineering agents for `ctxpack` development. Each agent has clear responsibilities, inputs, outputs, and success criteria. Agents can be assigned to team members or AI assistants.
 
+## Individual Agent Files
+
+Detailed documentation for each agent is in the `agents/` folder:
+
+| Agent | File |
+|-------|------|
+| Architecture Agent | [agents/architecture-agent.md](agents/architecture-agent.md) |
+| Specification Agent | [agents/specification-agent.md](agents/specification-agent.md) |
+| CLI Agent | [agents/cli-agent.md](agents/cli-agent.md) |
+| Walker Agent | [agents/walker-agent.md](agents/walker-agent.md) |
+| Reader Agent | [agents/reader-agent.md](agents/reader-agent.md) |
+| Noise Agent | [agents/noise-agent.md](agents/noise-agent.md) |
+| Ranker Agent | [agents/ranker-agent.md](agents/ranker-agent.md) |
+| Budget Agent | [agents/budget-agent.md](agents/budget-agent.md) |
+| Bundler Agent | [agents/bundler-agent.md](agents/bundler-agent.md) |
+| Manifest Agent | [agents/manifest-agent.md](agents/manifest-agent.md) |
+| Testing Agent | [agents/testing-agent.md](agents/testing-agent.md) |
+| Documentation Agent | [agents/documentation-agent.md](agents/documentation-agent.md) |
+| Integration Agent | [agents/integration-agent.md](agents/integration-agent.md) |
+
 ---
 
 ## Agent Definitions
